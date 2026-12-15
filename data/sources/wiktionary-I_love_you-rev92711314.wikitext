@@ -1,0 +1,237 @@
+{{trans-top|affirmation of romantic feeling}}
+* Adangme: {{t|ada|i suɔ mo}}
+* Afrikaans: {{t|af|ek het jou lief}}, {{t|af|ek is lief vir jou}}
+* Akan: {{t|ak|mo dow}} {{qualifier|Fanti}}
+* Albanian: {{t+|sq|të dua}}, {{t+|sq|të dashuroj}}
+* Altai:
+*: Southern Altai: {{t|alt|мен сени сӱӱп јадым}}
+* Alutiiq: {{t|ems|qunukamken}}
+* American Sign Language: {{t|ase|ILY@Side-PalmForward}}
+* Amharic: {{qualifier|to a man}} {{t|am|እወድሻለሁ}}, {{qualifier|to a woman}} {{t|am|እወድሃለሁ}}
+* Arabic: {{t|ar|أُحِبُّكَ}} {{qualifier|to a male}}, {{t|ar|أُحِبُّكِ}} {{qualifier|to a female}}
+*: Egyptian Arabic: {{t|arz|بحبك|tr=baḥebbak}} {{qualifier|to a male}}, {{t|arz|بحبك|tr=baḥebbik}} {{qualifier|to a female}}
+*: Moroccan Arabic: {{t|ary|كنبغيك|tr=kanebḡīk}}, {{t|ary|كنحبك|tr=kanḥabbak}}
+*: North Levantine Arabic: {{t-check|apc|بحبك|tr=bḥebbek}}
+* Aragonese: {{t|an|te quiero}}
+* Armenian: {{t|hy|ես քեզ սիրում եմ}}, {{t|hy|ես սիրում եմ քեզ}}, {{qualifier|Western Armenian}} {{t|hy|ես քեզ կը սիրեմ}}, {{qualifier|Western Armenian}} {{t|hy|ես կը սիրեմ քեզ}}
+* Assamese: {{t|as|মই তোমাক ভাল পাওঁ}}
+* Asturian: {{t|ast|te quiero}}, {{t|ast|quiérote}}
+* Azerbaijani: {{t|az|səni sevirəm}}
+* Bashkir: {{t|ba|мин һине яратам}}
+* Basque: {{qualifier|informal}} {{t|eu|maite haut}}, {{t|eu|maite zaitut}}, {{qualifier|plural}} {{t|eu|maite zaituztet}}
+* Belarusian: {{qualifier|informal}} {{t|be|я цябе́ каха́ю}}, {{qualifier|formal}} {{t|be|я вас каха́ю}}, {{qualifier|informal}} {{t|be|я цябе́ люблю́}}, {{qualifier|formal}} {{t|be|я вас люблю́}}
+* Bengali: {{t|bn|আমি তোমাকে ভালোবাসি}}
+* Bhojpuri: {{t-check|bho|हमके तोहसे लगाव हो गइल बा}}
+* Bikol:
+*: Central Bikol: {{t|bcl|padaba taka}}, {{t|bcl|padangat taka}}
+* Breton: {{t+|br|me da gar}}, {{t|br|me 'gar ac'hanout}}
+* Bulgarian: {{t|bg|оби́чам те}}
+* Burmese: {{t|my|ခင်ဗျားချစ်တယ်}} {{qualifier|said by a man}}, {{t|my|ရှင်ကိုချစ်တယ်}} {{qualifier|said by a woman}}, {{t|my|နင်ကိုငါချစ်တယ်}} {{qualifier|generic, informal}}, {{t|my|ချစ်ပါတယ်}}
+* Buryat: {{t|bua|би шамдаа дуратайб}}
+* Caló: {{t|rmq|te camelo}}
+* Catalan: {{t|ca|t'estimo}}, {{t|ca|t'estime}}, {{t|ca|t'estim}}
+* Cebuano: {{t|ceb|gihigugma ko ikaw}}
+* Chechen: {{qualifier|to female}} {{t|ce|суна хьо еза}}, {{qualifier|to male}} {{t|ce|суна хьо веза}}
+* Cherokee: {{t|chr|ᎬᎨᏳᎯ}}
+* Chichewa: {{t|ny|ndimakukonda}}
+* Chickasaw: {{t|cic|chiholloli}}
+* Chinese:
+*: Cantonese: {{t|yue|我愛你|tr=ngo5 oi3 nei5}} {{qualifier|formal, written}}, {{t|yue|我好鍾意你|tr=ngo5 hou2 zung1 ji3 nei5}} {{qualifier|colloquial}}
+*: Dungan: {{t|dng|вә нэ ни}}
+*: Hakka: {{t|hak|𠊎愛你|tr=ngài oi ǹ}}
+*: Hokkien: {{t|nan-hbl|我疼汝|tr=goá thiàⁿ lí / góa thiàⁿ lír / góa thiàⁿ lú / óa thiàⁿ lí / óa thiàⁿ lír}}, {{t|nan-hbl|我愛汝|tr=góa ài lí / góa ài lír / góa ài lú / óa ài lí / óa ài lír}}
+*: Mandarin: {{t+|cmn|我愛你|tr=wǒ ài nǐ}}
+*: Wu: {{t|wuu|我愛儂|tr=ngu e non}}
+* Chittagonian: {{t|ctg|আঁই তুয়ানরে বেশি গোম লাগে|tr=ām̐i tuẏānarē bēśi gōma lāgē}}
+* Chukchi: {{t|ckt|гымнан гыт ы’ԓгу тыԓгыркынигыт|tr=ɣəmnan ɣət əʔɬɣu təɬɣərkəniɣət}}
+* Chuvash: {{t|cv|эпӗ сана юрататӑп}}
+* Cia-Cia: {{t|cia|indau pe'elu iso'o}}
+* Circassian:
+*: East Circassian: {{t|kbd|фӏыуэ узолъагъу}}
+* Cornish: {{t|kw|My a'th kar}}
+* Corsican: {{qualifier|to female}} {{t|co|ti tengu cara}}, {{qualifier|to male}} {{t|co|ti tengu caru}}
+* Czech: {{t+|cs|miluji tě}}, {{qualifier|colloquial}} {{t+|cs|miluju tě}}, {{qualifier|formal}} {{t|cs|miluji vás}}, {{t|cs|miluju vás}}
+* Danish: {{t|da|jeg elsker dig}}
+* Dhivehi: {{t-check|dv|ކަލާ ދެކެ ވރަހ ލޯބިވޭ}}
+* Dolgan: {{t|dlg|мин энигин таптыыбын|tr=min enigin taptııbın}}
+* Dutch: {{t+check|nl|ik houd van je}}, {{t+check|nl|ik hou van je}}, {{t+check|nl|ik houd van jou}}, {{qualifier|emphasizes ''you''}} {{t+check|nl|ik hou van jou}}, {{qualifier|poetic}} {{t-check|nl|ik heb je lief}}, {{t+check|nl|ik zie je graag}}, {{qualifier|Flemish}} {{t+check|nl|ik zie u graag|alt=ik zie u graag}} <!-- was "[[ik zie u graag|ik zie u graag]]" - assumed inflected form or vocalised spelling; please verify if linking is acceptable. see [[User:Kephir/gadgets/xte#Translation_fixing]] -->, {{qualifier|Flemish}} {{t-check|nl|ik hou van u}}
+* Egyptian: {{qualifier|male to female}} {{t-egy|[[mrj|mr]][[.j]] [[ṯn]]|h=U7:r-A2-A1-T:n}}, {{qualifier|female to female}} {{t-egy|[[mrj|mr]][[.j]] [[ṯn]]|h=U7:r-A2-B1-T:n}}, {{qualifier|male to male}} {{t-egy|[[mrj|mr]][[.j]] [[ṯw]]|h=U7:r-A2-A1-T-w}}, {{qualifier|female to male}} {{t-egy|[[mrj|mr]][[.j]] [[ṯw]]|h=U7:r-A2-B1-T-w}}
+* Erzya: {{t|myv|вечктян}}, {{t|myv|мон тонь вечктян}}
+* Esperanto: {{t+|eo|mi amas vin}}
+* Estonian: {{t|et|mina armastan sind}}, {{t+|et|ma armastan sind}}
+* Ewondo: {{t|ewo|ma ding wa}}
+* Faroese: {{t|fo|eg elski teg}}
+* Finnish: {{t+|fi|minä rakastan sinua}}, {{t|fi|rakastan sinua}}
+* Franco-Provençal: {{t|frp|jo t'amo}}, {{t|frp|jo vos amo}}
+* French: {{t+|fr|je t'aime}} {{qualifier|informal singular}}, {{t|fr|je vous aime}} {{qualifier|formal and plural}}, {{t|fr|je t'adore}} {{qualifier|informal singular}}, {{t|fr|je vous adore}} {{qualifier|formal and plural}}
+*: Old French: {{t|fro|je t'aim}}
+* Frisian:
+*: West Frisian: {{t|fy|ik hâld fan dy}}
+* Galician: {{t|gl|ámote}}
+* Georgian: {{t-check|ka|მე შენ მიყვარხარ}}, {{t-check|ka|მე თქვენ მიყვარხართ}} (plural), {{t|ka|მიყვარხარ}}, {{t|ka|მიყვარხართ}}
+* German: {{t+|de|ich liebe dich}}, {{t|de|ich habe dich lieb}}, {{qualifier|plural}} {{t|de|ich liebe euch}}, {{qualifier|plural}} {{t|de|ich habe euch lieb}}, {{qualifier|formal, sg and pl}} {{t|de|ich liebe Sie}}, {{t|de|ich habe Sie lieb}}<!-- the subsections may need to be dealt with -->
+*: Alemannic German: {{t|gsw|ich lieb dich}}, {{t|gsw|i liäbä di}}, {{t|gsw|i ha di gärn}}, {{t|gsw|ich han dich gärn}}
+*: Alsatian Alemannic German: [[ich hoan dich gear]]
+*: Bavarian: {{t-check|bar|i mog di narrisch gern}}
+*: Colognian: [[isch han dich leev]], [[isch han dich jään]]
+*: High Saxonian: [[isch hab dsch gerne]]
+*: Swabian: [[i mog di]], [[i han di oifach gern]]
+* Greek: {{t|el|σε αγαπώ}}
+*: Ancient Greek: {{t|grc|σὲ φιλῶ}}, {{t|grc|σὲ ἀγαπῶ}}, {{t|grc|ἐγὼ σὲ φιλῶ}}, {{t|grc|ἐγὼ σὲ ἀγαπῶ}}
+* Greenlandic: {{t|kl|asavakkit}}
+* Guarani:
+*: Paraguayan Guarani: {{t-check|gug|rohayhu}}
+* Haitian Creole: {{t|ht|mwen renmen ou}}
+* Hausa: {{t|ha|ina sonki}}
+* Hawaiian: {{t|haw|aloha wau iāʻoe}}
+* Hebrew: {{qualifier|male to female}} {{t|he|אֲנִי אוֹהֵב אוֹתָךְ|tr=aní ohév otákh}}, {{qualifier|female to male}} {{t|he|אֲנִי אוֹהֵבֵת אוֹתְךָ|tr=aní ohévet otkhá}}, {{qualifier|male to male}} {{t|he|אֲנִי אוֹהֵב אוֹתְךָ|tr=aní ohév otkhá}}, {{qualifier|female to female}} {{t|he|אֲנִי אוֹהֵבֵת אוֹתָךְ|tr=aní ohévet otákh}}
+* Hiligaynon: {{t|hil|ginahigugma ko ikaw}}, {{t|hil|palangga ta ka}}
+* Hindi: {{t|hi|मैं तुमसे प्यार करता हूँ}} {{qualifier|informal, male speaker}}, {{t|hi|मैं तुमसे प्यार करती हूँ}} {{qualifier|informal, female speaker}}, {{t|hi|मैं तुम्हैं बहुत चाहता हूँ|m}}, {{t|hi|मैं तुम्हैं बहुत चाहती हूँ|f}}
+* Hmong:
+*: White Hmong: {{t|mww|kuv hlub koj}}
+* Hopi: {{t|hop|nu’ umi unangwa’ta}}
+* Hungarian: {{t+|hu|szeretlek}}, {{t|hu|([[én]]) [[szeretlek]] [[téged]]}}, {{q|formal}} {{t|hu|([[én]]) [[szeretem]] [[önt]]/[[magát]]}}
+* Ibaloi: {{t|ibl|pipiyam taka}}
+* Icelandic: {{t+|is|ég elska þig}}
+* Ido: {{t|io|me amoras tu}}
+* Igbo: {{t|ig|afulu m gi na anya}}, {{t|ig|Ahuru m gi na anya}}
+* Indonesian: {{t|id|aku cinta kamu}}, {{t|id|aku sayang kamu}}, {{t|id|aku suka sama kamu}}, {{t|id|saya cinta kamu}} {{qualifier|polite, formal}}, {{t|id|aku cinta padamu}} {{qualifier|poetic}}, {{t|id|aku cinta kepadamu}} {{qualifier|poetic}}, {{t|id|gua suka sama lu}} {{qualifier|Jakarta|slang}}, {{t|id|aku mencintaimu}}
+* Interlingua: {{t|ia|io te ama}}
+* Inuktitut: {{t|iu|ᓇᒡᓕᒋᕙᒋᑦ}}
+* Irish: {{t|ga|tá grá agam duit}}, {{t|ga|tá grá agam dhuit}}, {{t|ga|mo ghrá thú}}
+* Italian: {{qualifier|informal singular}} {{t|it|ti amo}}, {{qualifier|plural or formal}} {{t|it|vi amo}}
+* Jamaican Creole: {{t|jam|mi love yuh}}, {{t|jam|mi check fi yuh}}
+* Japanese: {{t+|ja|大好き|tr=daisuki}}, {{t|ja|君を愛している|tr=kimi o ai-shite iru}}, {{t|ja|愛してる|tr=ai-shiteru}}, {{t|ja|俺はお前のことが好きだ|tr=ore wa omae no koto ga suki da}} {{qualifier|man to his wife}}, {{t|ja|俺はお前が好きだ|tr=ore wa omae ga suki da}} {{qualifier|man to his wife}}, {{t|ja|好きよ|tr=suki yo}} {{qualifier|girlish}}, {{t|ja|私はあなたが好きだ|tr=watashi wa anata ga suki da}}, {{t|ja|アイ・ラブ・ユー|tr=ai-rabu-yū}}
+*: {{qualifier|Kansai}}+: {{t|ja|好いとんねん|tr=suitonnen}}, {{t|ja|好きやねん|tr=sukiyanen}}
+* Javanese: {{t|jv|kula tresna sampeyan}}, {{t|jv|aku tresna sampeyan}}
+* Jingpho: {{t|kac|nang hpe ngai tsaw ra ai}}
+* Kabyle: {{qualifier|to a male}} {{t|kab|Hamlaγk}}, {{qualifier|to a female}} {{t|kab|Hamlaγkem}}
+* Kalmyk: {{t|xal|би чамд дуртав}}
+* Kankanaey: {{t|kne|laylaydek sik-a}}
+* Kannada: {{t|kn|ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ}}, {{t|kn|ನಾನು ನಿನ್ನನ್ನು ಇಷ್ಟಪಟ್ಟಿರುವೆ}}
+* Kapampangan: {{t|pam|kaluguran daka}}, {{t|pam|palsintan daka}}
+* Karachay-Balkar: {{t|krc|мен сени сюеме}}
+* Karelian: {{t|krl|minä armastan sindai}}
+* Kashmiri: {{t|ks|مےٚ چھِ چٲنؠ ماے|tr=me chi cạ̄n' māy}}
+* Kazakh: {{t|kk|мен сені сүйемін}}, {{t|kk|мен сені жақсы көремін}}, {{t|kk|мен саған ғашықпын}}
+* Khakas: {{t|kjh|мин сағаа хынчам}}, {{t|kjh|мин сағаа кӧӧленчем}}
+* Khmer: {{qualifier|man to woman}} {{t|km|បងស្រឡាញ់អូន}}, {{qualifier|woman to man}} {{t|km|អូនស្រឡាញ់បង}}, {{t|km|ខ្ញុំ​ស្រលាញ់​អ្នក|tr=khñom srɑlañ nĕək}} {{qualifier|gender neutral}}
+* Komi:
+*: Komi-Zyrian: {{t|kpv|ме тэнӧ радейта}}
+* Korean: {{t|ko|좋아해요}}, {{t+|ko|사랑해}}, {{t|ko|사랑해요}}, {{t+|ko|사랑합니다}}
+* Koryak: {{t|kpy|гымнан гыччи ылӈу тыкулӈыги|tr=ɣəmnan ɣəčči əlŋu təkulŋəɣi}}
+* Kristang: {{t|mcm|Em t' amo'b}}
+* Kumyk: {{t|kum|мен сени сюемен}}
+* Kurdish:
+*: Central Kurdish: {{t|ckb|من حەزم لێتە‌}}, {{t|ckb|من عاشقی تۆم}}, {{t|ckb|من عاشقتم}}
+*: Northern Kurdish: {{t+|kmr|te dievînim}}, {{t+|kmr|hez ji te dikim}}, {{t+|kmr|ez ji te hez dikim}}, {{t+|kmr|evîndarê te me|m}}, {{t+|kmr|evîndara te me|f}}, {{t+|kmr|min tu divê}}, {{t+|kmr|aşiqê te me|m}}, {{t+|kmr|aşiqa te me}}, {{t+|kmr|ez ji te hez dikim}}, {{t+|kmr|ez hez ji te dikim}}, {{t+|kmr|ez hej te dikim}}
+* Kyrgyz: {{t|ky|мен сени сүйөм}}
+* Lao: {{t|lo|ຂ້ອຍຮັກເຈົ້າ}}
+* Latin: {{qualifier|singular}} {{t|la|te amo}}, {{qualifier|plural}} {{t|la|vos amo}}, {{qualifier|old}} {{t|la|amo te}}, {{qualifier|old, emphasis}} {{t|la|ego amo te}}
+* Latvian: {{t|lv|es mīlu tevi}}, {{t|lv|es tevi mīlu}}
+* Lezgi: {{t|lez|заз вун кӏанзава}}
+* Lingala: {{t|ln|nalingí yɔ̌}}
+* Lithuanian: {{t|lt|aš tave myliu}}, {{t|lt|aš myliu tave}}, {{t|lt|myliu tave}}
+* Lombard: {{t-check|lmo|tə vöri bén}}, {{t-check|lmo|të vöri bén}}
+* Louisiana Creole: {{t|lou|mo laime toi}}
+* Low German:
+*: German Low German: {{t|nds-de|ik leev di}}, {{t|nds-de|ik heff di geern}}, {{t|nds-de|ik heff di leef}}
+* Luo: {{t|luo|aheri}}
+* Lushootseed: {{t|lut|ʔəsx̌aƛ̕tubicid čəd}}
+* Luxembourgish: {{t+|lb|Ech hunn dech gär}}
+* Macedonian: {{t|mk|те сакам}}, {{t|mk|те љубам}} {{qualifier|less common}}
+* Malay: {{t|ms|saya cintakan mu}}, {{t|ms|saya sayangkan mu}}, {{t|ms|saya sayangkan engkau}}, {{t|ms|saya cintakan awak}}, {{t|ms|saya cintamu}}, {{t|ms|saya sayangmu}}, {{t|ms|saya cinta kamu}}, {{t|ms|aku cinta padamu}}
+* Malayalam: {{t|ml|ഞാൻ നിന്നെ പ്രേമിക്കുന്നു}}, {{t|ml|ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു}}
+* Maltese: {{t|mt|nħobbok|alt=inħobbok}}
+* Manx: {{t|gv|ta graih aym ort}}
+* Māori: {{t|mi|kei te aroha au i a koe}}
+* Marathi: {{t|mr|माझं तुझ्यावर प्रेम आहे}}
+* Mari:
+*: Eastern Mari: {{t|mhr|мый тыйым йӧратем}}
+* Mohawk: {{t|moh|konoronhkwa}}
+* Moksha: {{t|mdf|келькте}}, {{t|mdf|мон тонь келькте}}
+* Mongolian:
+*: Cyrillic: {{t|mn|би чамд хайртай}}
+* Moore: {{t|mos|mam nonga fo}}
+* Navajo: {{t|nv|ayóóʼánííníshʼní}}
+* Neapolitan: {{t|nap|ti amo}}
+* Nepali: {{qualifier|I love you}} {{t|ne|म तिमीलाई माया गर्छु।}}
+* Norwegian:
+*: Bokmål: {{t+|nb|jeg elsker deg}} {{qualifier|Bokmål|Riksmål|romantic}}
+*: Nynorsk: {{t|nn|eg elskar deg}} {{qualifier|Nynorsk|romantic}}
+* Occitan: {{t|oc|t'aimi}}, {{t|oc|que t'aimi}}, {{t|oc|t'estimi}}
+* Odia: {{t|or|ମୁଁ ତୁମକୁ ଭଲପାଏ}}
+* Ojibwe: {{t|oj|gizaagi'in}}
+* Old English: {{t|ang|iċ lufiġe þē}}
+* Old Tupi: {{t|tpw|oroaûsub}}, {{t|tpw|ixé oroaûsub}}
+* Oneida: {{t|one|kunolúkhwaʼ|s}}
+* Pangasinan: {{t|pag|inaro taka}}
+* Papiamentu: {{t|pap|mi stima bo}}
+* Pashto: {{t|ps|تا سره مينه کوم|tr=tā sara mina kawəm}}
+* Persian:
+*: Iranian Persian: {{t|fa-ira|عاشِقِتَم}}, {{t|fa-ira|دوسْتَت دارَم}}
+* Phuthi: {{t|bnt-phu|Giyakutshadza}}
+* Pipil: {{t|ppl|nimetztasujta}}, {{t|ppl|nimetzneki}}
+* Polish: {{t|pl|kocham cię}}
+* Portuguese: {{t|pt|amo-te}}, {{t|pt|te amo|alt=(eu) te amo}}, {{t|pt|amo você|alt=(eu) amo você}} {{qualifier|Brazil}}
+* Punjabi:
+*: Gurmukhi: {{t|pa|ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ}} {{qualifier|male speaker}}, {{t|pa|ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦੀ ਹਾਂ}} {{qualifier|female speaker}}
+*: Shahmukhi: {{t|pa|میں تُہانوں پیار کردا ہاں|tr=ma͠i tuhānũ pyār karda hā̃}} {{qualifier|male speaker}}, {{t|pa|میں تُہانوں پیار کردی ہاں|tr=ma͠i tuhānũ pyār kardī hā̃}} {{qualifier|female speaker}}
+* Quechua: {{qualifier|Bolivia}} {{t|qu|qanta munani}}, {{qualifier|Ecuador}} {{t|qu|Canda munani}}
+* Romanian: {{t|ro|te iubesc}}
+* Romansh: {{t|rm|jau hai tai gument}}
+* Russian: {{t|ru|я вас люблю́}} {{qualifier|formal or plural}}, {{t+|ru|я люблю тебя}} {{t+|ru|я тебя́ люблю́}} {{qualifier|intimate, informal}}
+* Sami:
+*: Inari Sami: {{t|smn|mun rähistâm tuu}}
+*: Northern Sami: {{t|se|mun ráhkistan du}}
+*: Skolt Sami: {{t|sms|mon rääʹǩǩstam tuu}}
+* Sanskrit: {{t|sa|त्वयि स्निह्यामि}}
+* Scots: {{t|sco|A luive ye}}
+*: {{qualifier|Dundee}}: {{t|sco|Eh loe ye}}
+* Scottish Gaelic: {{qualifier|intimate}} {{t|gd|tha gràdh agam dhut}}, {{qualifier|intimate}} {{t|gd|tha gaol agam ort}}, {{qualifier|formal, plural}} {{t|gd|tha gràdh agam dhuibh}}
+* Serbo-Croatian:
+*: Cyrillic: {{t|sh|во̏лӣм те}}, {{t|sh|ја те во̏лӣм}}
+*: Latin: {{t+|sh|vȍlīm te}}, {{t|sh|ja te volim}}
+* Shona: {{t|sn|Ndinokuda}}
+* Shor: {{t|cjs|мен саға кӧленчам|tr=men sağa kölençam}}
+* Sindhi: {{t-check|sd|tr=man tokhe prem karyan to}} {{qualifier|to female}}, {{t-check|sd|tr=man tokhe prem karyan ti}} {{qualifier|to male}}
+* Sinhalese: {{t|si|මම ඔයාට ආදරෙයි}}, {{t|si|මම ඔබට ආදරෙයි}}
+* Slovak: {{t|sk|ľúbim ťa}}, {{t|sk|milujem ťa}}, {{t|sk|mám ťa rád}}, {{t|sk|mám ťa rada}}
+* Slovene: {{t|sl|ljubim te}}, {{t|sl|ljubim vaju}}, {{t|sl|ljubim vas}}
+* Somali: {{t|so|Waan ku jeclahay}}
+* Sotho: {{t|st|ke a go rata}}
+* Spanish: {{qualifier|often romantic}} {{t|es|te quiero}}, {{qualifier|usually romantic}} {{t|es|te amo}}
+* Sumerian: {{t-check|sux|𒆠 𒈬𒊏𒉘𒂗|tr=ki murag̃en}}
+* Sundanese: {{t|su|Abdi bogoh ka anjeun}}
+* Swahili: {{t+|sw|nakupenda}}, {{t|sw|ninakupenda}}
+* Swedish: {{t+|sv|jag älskar dig}}
+* Sylheti: {{t|syl|ꠝꠥꠁ ꠔꠥꠝꠣꠞꠦ ꠜꠣꠟꠣ ꠙꠣꠁ}}, {{t|syl|ꠀꠝꠤ ꠔꠥꠝꠣꠞꠦ ꠜꠣꠟꠣ ꠙꠣꠁ}}
+* Tabasaran: {{t|tab|узуз уву ккунжазуз}}
+* Tagalog: {{t|tl|mahal kita}}, {{t|tl|iniibig kita}}, {{t|tl|iniirog kita}}
+* Tahitian: {{t|ty|ua here vau ia oe}}
+* Tajik: {{t|tg|ман туро дӯст медорам}}, {{t|tg|туро нағз мебинам}}, {{t|tg|дӯстат дорам}}, {{t|tg|ошиқатам}}
+* Tamil: {{t|ta|நான் உன்னைக் காதலிக்கிறேன்}}, {{t|ta|நான் உன்னைக் காதலிக்கின்றேன்}}
+* Tatar: {{t|tt|мин сине яратам}}
+* Telugu: {{t|te|నేను నిన్ను ప్రేమిస్తున్నాను}}
+* Thai: {{t+|th|ผมรักคุณ}} {{qualifier|informal, male speaker}}, {{t+|th|ฉันรักคุณ}} {{qualifier|informal, female speaker}}, {{t|th|ฉันรักเธอ|tr=chǎn rák təə}} {{qualifier|generic, colloquial}}, {{t|th|รักนะ}} {{qualifier|informal}}
+* Tok Pisin: {{t|tpi|mi lavim yu}}
+* Tswana: {{t|tn|ke a go rata}}
+* Tumbuka: {{t|tum|nkhukutemwa}}
+* Turkish: {{t+|tr|seni seviyorum}}
+* Turkmen: {{t|tk|men seni söýýärin}}
+* Udmurt: {{t|udm|мон тонэ яратӥсько}}
+* Ukrainian: {{t|uk|я тебе́ коха́ю}} {{qualifier|intimate}}, {{t|uk|я вас коха́ю}} {{qualifier|formal, plural}}, {{t|uk|я тебе́ люблю́}}, {{t|uk|я вас люблю́}}
+* Urdu: {{t|ur|مُجھے تُم سے پْیار ہَے}} {{qualifier|no gender}}, {{t|ur|میں تُم سے پْیار کَرْتا ہُوں}} {{qualifier|more literal, male, intimate}}, {{t|ur|میں آپ سے پْیار کَرْتی ہُوں}} {{qualifier|more literal, female, intimate}}, {{t|ur|میں آپ سے پْیار کَرْتا ہُوں}} {{qualifier|more literal, male}}, {{t|ur|میں آپ سے پْیار کَرْتی ہُوں}} {{qualifier|more literal, female}}
+* Uzbek: {{t|uz|men seni sevaman}}, {{t|uz|men seni yaxshi koʻraman}}
+* Venetan: {{t|vec|te amo}}, {{t|vec|te vojo ben}}
+* Vietnamese: (pronoun for speaker) + {{t+|vi|yêu}} + (pronoun for listener), e.g., {{t|vi|em yêu anh}} {{qualifier|wife to husband, girlfriend to boyfriend}}, {{t|vi|anh yêu em}} {{qualifier|husband to wife, boyfriend to girlfriend}}, {{t|vi|tớ yêu cậu}} {{qualifier|to a male friend}}, {{t|vi|mình yêu bạn}} {{qualifier|somewhat impersonal}}, {{t|vi|ngộ ái nị}} {{qualifier|slang, humorous}}
+* Volapük: {{t|vo|Löfob oli}}
+* Welsh: {{t|cy|'Rwy'n dy garu di}}, {{t|cy|Yr wyf i yn dy garu di}}, {{t|cy|Yr wyf i yn dy garu di chwi}}, {{t|cy|Dw i'n dy garu}}, {{t|cy|caru chdi}} {{q|Northern, informal}}
+* Xhosa: {{t|xh|ndiyakuthanda}}
+* Yakut: {{t|sah|мин эйигин таптыыбын|alt=мин эйиги́н тапты́ыбын}}
+* Yiddish: {{t|yi|איך ליבע דיך}}, {{t|yi|איך האָב דיך ליב}}
+* Yoruba: {{t|yo|mo nífẹ̀ẹ́ yín}} {{qualifier|honorific or plural}}, {{t|yo|mo nífẹ̀ẹ́ rẹ}} {{qualifier|casual}}
+* Yup'ik: {{t|esu|kenkamken}}
+* Zazaki: {{t|zza|ez to sinena}}
+* Zulu: {{t|zu|ngiyakuthanda}}
+{{trans-bottom}}

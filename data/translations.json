@@ -1,0 +1,3527 @@
+{
+  "version": 1,
+  "generatedFrom": "data/sources/wiktionary-I_love_you-rev92711314.wikitext",
+  "attribution": "Translations from English Wiktionary, “I love you” — translations (romantic sense), https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314, licensed CC BY-SA 4.0.",
+  "excluded": [
+    {
+      "key": "American Sign Language",
+      "reason": "Sign language gloss, not written text."
+    },
+    {
+      "key": "Egyptian",
+      "reason": "Hieroglyphic notation only; no renderable phrase."
+    },
+    {
+      "key": "German/Alsatian Alemannic German",
+      "reason": "No translation template on this line (bare link or non-text notation)."
+    },
+    {
+      "key": "German/Colognian",
+      "reason": "No translation template on this line (bare link or non-text notation)."
+    },
+    {
+      "key": "German/High Saxonian",
+      "reason": "No translation template on this line (bare link or non-text notation)."
+    },
+    {
+      "key": "German/Swabian",
+      "reason": "No translation template on this line (bare link or non-text notation)."
+    },
+    {
+      "key": "Norwegian/Nynorsk",
+      "reason": "Written standard of Norwegian; Bokmål entry kept."
+    },
+    {
+      "key": "Punjabi/Shahmukhi",
+      "reason": "Same language as the Gurmukhi entry; kept once."
+    },
+    {
+      "key": "Serbo-Croatian/Cyrillic",
+      "reason": "Same language as the Latin-script entry; kept once."
+    },
+    {
+      "key": "Sindhi",
+      "reason": "Snapshot provides romanization only, no native-script phrase."
+    },
+    {
+      "key": "Sumerian",
+      "reason": "Cuneiform, flagged by Wiktionary for checking, poor font support."
+    }
+  ],
+  "entries": [
+    {
+      "id": "english",
+      "languageName": "English",
+      "nativeLanguageName": "English",
+      "languageCode": "en",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "I love you",
+      "translationStatus": "verified",
+      "source": {
+        "name": "Source phrase",
+        "url": "",
+        "license": "n/a"
+      },
+      "notes": "The phrase every other entry translates."
+    },
+    {
+      "id": "adangme",
+      "languageName": "Adangme",
+      "languageCode": "ada",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "i suɔ mo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "afrikaans",
+      "languageName": "Afrikaans",
+      "nativeLanguageName": "Afrikaans",
+      "languageCode": "af",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ek het jou lief",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "akan",
+      "languageName": "Akan",
+      "nativeLanguageName": "Akan",
+      "languageCode": "ak",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mo dow",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: Fanti."
+    },
+    {
+      "id": "albanian",
+      "languageName": "Albanian",
+      "nativeLanguageName": "shqip",
+      "languageCode": "sq",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "të dua",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "southern-altai",
+      "languageName": "Southern Altai",
+      "languageCode": "alt",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен сени сӱӱп јадым",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "alutiiq",
+      "languageName": "Alutiiq",
+      "languageCode": "ems",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "qunukamken",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "amharic",
+      "languageName": "Amharic",
+      "nativeLanguageName": "አማርኛ",
+      "languageCode": "am",
+      "script": "Ethi",
+      "direction": "ltr",
+      "phrase": "እወድሻለሁ",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to a man. Wiktionary's gender qualifiers for the two forms look swapped (-ሻ is the feminine suffix). Form chosen is believed to address a woman; confirm with a native speaker."
+    },
+    {
+      "id": "arabic",
+      "languageName": "Arabic",
+      "nativeLanguageName": "العربية",
+      "languageCode": "ar",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "أُحِبُّكِ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to a female."
+    },
+    {
+      "id": "egyptian-arabic",
+      "languageName": "Egyptian Arabic",
+      "languageCode": "arz",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "بحبك",
+      "romanization": "baḥebbik",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to a female."
+    },
+    {
+      "id": "moroccan-arabic",
+      "languageName": "Moroccan Arabic",
+      "languageCode": "ary",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "كنبغيك",
+      "romanization": "kanebḡīk",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "north-levantine-arabic",
+      "languageName": "North Levantine Arabic",
+      "languageCode": "apc",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "بحبك",
+      "romanization": "bḥebbek",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "aragonese",
+      "languageName": "Aragonese",
+      "languageCode": "an",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te quiero",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "armenian",
+      "languageName": "Armenian",
+      "nativeLanguageName": "հայերեն",
+      "languageCode": "hy",
+      "script": "Armn",
+      "direction": "ltr",
+      "phrase": "ես քեզ սիրում եմ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "assamese",
+      "languageName": "Assamese",
+      "nativeLanguageName": "অসমীয়া",
+      "languageCode": "as",
+      "script": "Beng",
+      "direction": "ltr",
+      "phrase": "মই তোমাক ভাল পাওঁ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "asturian",
+      "languageName": "Asturian",
+      "nativeLanguageName": "asturianu",
+      "languageCode": "ast",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te quiero",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "azerbaijani",
+      "languageName": "Azerbaijani",
+      "nativeLanguageName": "azərbaycan",
+      "languageCode": "az",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "səni sevirəm",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "bashkir",
+      "languageName": "Bashkir",
+      "languageCode": "ba",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мин һине яратам",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "basque",
+      "languageName": "Basque",
+      "nativeLanguageName": "euskara",
+      "languageCode": "eu",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "maite haut",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal."
+    },
+    {
+      "id": "belarusian",
+      "languageName": "Belarusian",
+      "nativeLanguageName": "беларуская",
+      "languageCode": "be",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "я цябе кахаю",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal."
+    },
+    {
+      "id": "bengali",
+      "languageName": "Bengali",
+      "nativeLanguageName": "বাংলা",
+      "languageCode": "bn",
+      "script": "Beng",
+      "direction": "ltr",
+      "phrase": "আমি তোমাকে ভালোবাসি",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "bhojpuri",
+      "languageName": "Bhojpuri",
+      "nativeLanguageName": "भोजपुरी",
+      "languageCode": "bho",
+      "script": "Deva",
+      "direction": "ltr",
+      "phrase": "हमके तोहसे लगाव हो गइल बा",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "central-bikol",
+      "languageName": "Central Bikol",
+      "languageCode": "bcl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "padaba taka",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "breton",
+      "languageName": "Breton",
+      "nativeLanguageName": "brezhoneg",
+      "languageCode": "br",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "me da gar",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "bulgarian",
+      "languageName": "Bulgarian",
+      "nativeLanguageName": "български",
+      "languageCode": "bg",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "обичам те",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "burmese",
+      "languageName": "Burmese",
+      "nativeLanguageName": "မြန်မာ",
+      "languageCode": "my",
+      "script": "Mymr",
+      "direction": "ltr",
+      "phrase": "ချစ်ပါတယ်",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "buryat",
+      "languageName": "Buryat",
+      "languageCode": "bua",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "би шамдаа дуратайб",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "calo",
+      "languageName": "Caló",
+      "languageCode": "rmq",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te camelo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "catalan",
+      "languageName": "Catalan",
+      "nativeLanguageName": "català",
+      "languageCode": "ca",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "t'estimo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "cebuano",
+      "languageName": "Cebuano",
+      "nativeLanguageName": "Cebuano",
+      "languageCode": "ceb",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "gihigugma ko ikaw",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chechen",
+      "languageName": "Chechen",
+      "nativeLanguageName": "нохчийн",
+      "languageCode": "ce",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "суна хьо еза",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to female."
+    },
+    {
+      "id": "cherokee",
+      "languageName": "Cherokee",
+      "nativeLanguageName": "ᏣᎳᎩ",
+      "languageCode": "chr",
+      "script": "Cher",
+      "direction": "ltr",
+      "phrase": "ᎬᎨᏳᎯ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chichewa",
+      "languageName": "Chichewa",
+      "languageCode": "ny",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ndimakukonda",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chickasaw",
+      "languageName": "Chickasaw",
+      "languageCode": "cic",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "chiholloli",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "cantonese-chinese",
+      "languageName": "Cantonese (Chinese)",
+      "nativeLanguageName": "粵語",
+      "languageCode": "yue",
+      "script": "Hani",
+      "direction": "ltr",
+      "phrase": "我愛你",
+      "romanization": "ngo5 oi3 nei5",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: formal, written."
+    },
+    {
+      "id": "dungan-chinese",
+      "languageName": "Dungan (Chinese)",
+      "languageCode": "dng",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "вә нэ ни",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hakka-chinese",
+      "languageName": "Hakka (Chinese)",
+      "languageCode": "hak",
+      "script": "Hani",
+      "direction": "ltr",
+      "phrase": "𠊎愛你",
+      "romanization": "ngài oi ǹ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hokkien-chinese",
+      "languageName": "Hokkien (Chinese)",
+      "languageCode": "nan",
+      "script": "Hani",
+      "direction": "ltr",
+      "phrase": "我疼汝",
+      "romanization": "goá thiàⁿ lí",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "mandarin-chinese",
+      "languageName": "Mandarin (Chinese)",
+      "nativeLanguageName": "中文",
+      "languageCode": "cmn",
+      "script": "Hani",
+      "direction": "ltr",
+      "phrase": "我愛你",
+      "romanization": "wǒ ài nǐ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "wu-chinese",
+      "languageName": "Wu (Chinese)",
+      "languageCode": "wuu",
+      "script": "Hani",
+      "direction": "ltr",
+      "phrase": "我愛儂",
+      "romanization": "ngu e non",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chittagonian",
+      "languageName": "Chittagonian",
+      "languageCode": "ctg",
+      "script": "Beng",
+      "direction": "ltr",
+      "phrase": "আঁই তুয়ানরে বেশি গোম লাগে",
+      "romanization": "ām̐i tuẏānarē bēśi gōma lāgē",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chukchi",
+      "languageName": "Chukchi",
+      "languageCode": "ckt",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "гымнан гыт ы’ԓгу тыԓгыркынигыт",
+      "romanization": "ɣəmnan ɣət əʔɬɣu təɬɣərkəniɣət",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "chuvash",
+      "languageName": "Chuvash",
+      "nativeLanguageName": "чӑваш",
+      "languageCode": "cv",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "эпӗ сана юрататӑп",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "cia-cia",
+      "languageName": "Cia-Cia",
+      "languageCode": "cia",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "indau pe'elu iso'o",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "east-circassian",
+      "languageName": "East Circassian",
+      "languageCode": "kbd",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "фӏыуэ узолъагъу",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "cornish",
+      "languageName": "Cornish",
+      "nativeLanguageName": "kernewek",
+      "languageCode": "kw",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "My a'th kar",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "corsican",
+      "languageName": "Corsican",
+      "languageCode": "co",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ti tengu cara",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to female."
+    },
+    {
+      "id": "czech",
+      "languageName": "Czech",
+      "nativeLanguageName": "čeština",
+      "languageCode": "cs",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "miluji tě",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "danish",
+      "languageName": "Danish",
+      "nativeLanguageName": "dansk",
+      "languageCode": "da",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "jeg elsker dig",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "dhivehi",
+      "languageName": "Dhivehi",
+      "languageCode": "dv",
+      "script": "Thaa",
+      "direction": "rtl",
+      "phrase": "ކަލާ ދެކެ ވރަހ ލޯބިވޭ",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "dolgan",
+      "languageName": "Dolgan",
+      "languageCode": "dlg",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мин энигин таптыыбын",
+      "romanization": "min enigin taptııbın",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "dutch",
+      "languageName": "Dutch",
+      "nativeLanguageName": "Nederlands",
+      "languageCode": "nl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ik hou van jou",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: emphasizes ''you''. Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "erzya",
+      "languageName": "Erzya",
+      "languageCode": "myv",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "вечктян",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "esperanto",
+      "languageName": "Esperanto",
+      "nativeLanguageName": "Esperanto",
+      "languageCode": "eo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mi amas vin",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "estonian",
+      "languageName": "Estonian",
+      "nativeLanguageName": "eesti",
+      "languageCode": "et",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mina armastan sind",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ewondo",
+      "languageName": "Ewondo",
+      "nativeLanguageName": "ewondo",
+      "languageCode": "ewo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ma ding wa",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "faroese",
+      "languageName": "Faroese",
+      "nativeLanguageName": "føroyskt",
+      "languageCode": "fo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "eg elski teg",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "finnish",
+      "languageName": "Finnish",
+      "nativeLanguageName": "suomi",
+      "languageCode": "fi",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "minä rakastan sinua",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "franco-provencal",
+      "languageName": "Franco-Provençal",
+      "languageCode": "frp",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "jo t'amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "french",
+      "languageName": "French",
+      "nativeLanguageName": "français",
+      "languageCode": "fr",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "je t'aime",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal singular."
+    },
+    {
+      "id": "old-french",
+      "languageName": "Old French",
+      "languageCode": "fro",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "je t'aim",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "west-frisian",
+      "languageName": "West Frisian",
+      "nativeLanguageName": "Frysk",
+      "languageCode": "fy",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ik hâld fan dy",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "galician",
+      "languageName": "Galician",
+      "nativeLanguageName": "galego",
+      "languageCode": "gl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ámote",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "georgian",
+      "languageName": "Georgian",
+      "nativeLanguageName": "ქართული",
+      "languageCode": "ka",
+      "script": "Geor",
+      "direction": "ltr",
+      "phrase": "მიყვარხარ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "german",
+      "languageName": "German",
+      "nativeLanguageName": "Deutsch",
+      "languageCode": "de",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ich liebe dich",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "alemannic-german",
+      "languageName": "Alemannic German",
+      "nativeLanguageName": "Schwiizertüütsch",
+      "languageCode": "gsw",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ich lieb dich",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "bavarian-german",
+      "languageName": "Bavarian (German)",
+      "languageCode": "bar",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "i mog di narrisch gern",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "greek",
+      "languageName": "Greek",
+      "nativeLanguageName": "Ελληνικά",
+      "languageCode": "el",
+      "script": "Grek",
+      "direction": "ltr",
+      "phrase": "σε αγαπώ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ancient-greek",
+      "languageName": "Ancient Greek",
+      "languageCode": "grc",
+      "script": "Grek",
+      "direction": "ltr",
+      "phrase": "σὲ φιλῶ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "greenlandic",
+      "languageName": "Greenlandic",
+      "nativeLanguageName": "kalaallisut",
+      "languageCode": "kl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "asavakkit",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "paraguayan-guarani",
+      "languageName": "Paraguayan Guarani",
+      "languageCode": "gug",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "rohayhu",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "haitian-creole",
+      "languageName": "Haitian Creole",
+      "languageCode": "ht",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mwen renmen ou",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hausa",
+      "languageName": "Hausa",
+      "nativeLanguageName": "Hausa",
+      "languageCode": "ha",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ina sonki",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hawaiian",
+      "languageName": "Hawaiian",
+      "nativeLanguageName": "ʻŌlelo Hawaiʻi",
+      "languageCode": "haw",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "aloha wau iāʻoe",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hebrew",
+      "languageName": "Hebrew",
+      "nativeLanguageName": "עברית",
+      "languageCode": "he",
+      "script": "Hebr",
+      "direction": "rtl",
+      "phrase": "אֲנִי אוֹהֵב אוֹתָךְ",
+      "romanization": "aní ohév otákh",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: male to female."
+    },
+    {
+      "id": "hiligaynon",
+      "languageName": "Hiligaynon",
+      "languageCode": "hil",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ginahigugma ko ikaw",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hindi",
+      "languageName": "Hindi",
+      "nativeLanguageName": "हिन्दी",
+      "languageCode": "hi",
+      "script": "Deva",
+      "direction": "ltr",
+      "phrase": "मैं तुमसे प्यार करता हूँ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal, male speaker."
+    },
+    {
+      "id": "white-hmong",
+      "languageName": "White Hmong",
+      "languageCode": "mww",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kuv hlub koj",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hopi",
+      "languageName": "Hopi",
+      "languageCode": "hop",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nu’ umi unangwa’ta",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "hungarian",
+      "languageName": "Hungarian",
+      "nativeLanguageName": "magyar",
+      "languageCode": "hu",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "szeretlek",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ibaloi",
+      "languageName": "Ibaloi",
+      "languageCode": "ibl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "pipiyam taka",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "icelandic",
+      "languageName": "Icelandic",
+      "nativeLanguageName": "íslenska",
+      "languageCode": "is",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ég elska þig",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ido",
+      "languageName": "Ido",
+      "languageCode": "io",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "me amoras tu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "igbo",
+      "languageName": "Igbo",
+      "nativeLanguageName": "Igbo",
+      "languageCode": "ig",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "afulu m gi na anya",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "indonesian",
+      "languageName": "Indonesian",
+      "nativeLanguageName": "Indonesia",
+      "languageCode": "id",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "aku cinta kamu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "interlingua",
+      "languageName": "Interlingua",
+      "nativeLanguageName": "interlingua",
+      "languageCode": "ia",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "io te ama",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "inuktitut",
+      "languageName": "Inuktitut",
+      "languageCode": "iu",
+      "script": "Cans",
+      "direction": "ltr",
+      "phrase": "ᓇᒡᓕᒋᕙᒋᑦ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "irish",
+      "languageName": "Irish",
+      "nativeLanguageName": "Gaeilge",
+      "languageCode": "ga",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "tá grá agam duit",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "italian",
+      "languageName": "Italian",
+      "nativeLanguageName": "italiano",
+      "languageCode": "it",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ti amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal singular."
+    },
+    {
+      "id": "jamaican-creole",
+      "languageName": "Jamaican Creole",
+      "languageCode": "jam",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mi love yuh",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "japanese",
+      "languageName": "Japanese",
+      "nativeLanguageName": "日本語",
+      "languageCode": "ja",
+      "script": "Jpan",
+      "direction": "ltr",
+      "phrase": "愛してる",
+      "romanization": "ai-shiteru",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "javanese",
+      "languageName": "Javanese",
+      "nativeLanguageName": "Jawa",
+      "languageCode": "jv",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kula tresna sampeyan",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "jingpho",
+      "languageName": "Jingpho",
+      "languageCode": "kac",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nang hpe ngai tsaw ra ai",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kabyle",
+      "languageName": "Kabyle",
+      "nativeLanguageName": "Taqbaylit",
+      "languageCode": "kab",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Hamlaγkem",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: to a female."
+    },
+    {
+      "id": "kalmyk",
+      "languageName": "Kalmyk",
+      "languageCode": "xal",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "би чамд дуртав",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kankanaey",
+      "languageName": "Kankanaey",
+      "languageCode": "kne",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "laylaydek sik-a",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kannada",
+      "languageName": "Kannada",
+      "nativeLanguageName": "ಕನ್ನಡ",
+      "languageCode": "kn",
+      "script": "Knda",
+      "direction": "ltr",
+      "phrase": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kapampangan",
+      "languageName": "Kapampangan",
+      "languageCode": "pam",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kaluguran daka",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "karachay-balkar",
+      "languageName": "Karachay-Balkar",
+      "languageCode": "krc",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен сени сюеме",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "karelian",
+      "languageName": "Karelian",
+      "languageCode": "krl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "minä armastan sindai",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kashmiri",
+      "languageName": "Kashmiri",
+      "nativeLanguageName": "کٲشُر",
+      "languageCode": "ks",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "مےٚ چھِ چٲنؠ ماے",
+      "romanization": "me chi cạ̄n' māy",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kazakh",
+      "languageName": "Kazakh",
+      "nativeLanguageName": "қазақ тілі",
+      "languageCode": "kk",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен сені сүйемін",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "khakas",
+      "languageName": "Khakas",
+      "languageCode": "kjh",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мин сағаа хынчам",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "khmer",
+      "languageName": "Khmer",
+      "nativeLanguageName": "ខ្មែរ",
+      "languageCode": "km",
+      "script": "Khmr",
+      "direction": "ltr",
+      "phrase": "បងស្រឡាញ់អូន",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: man to woman."
+    },
+    {
+      "id": "komi-zyrian",
+      "languageName": "Komi-Zyrian",
+      "languageCode": "kpv",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "ме тэнӧ радейта",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "korean",
+      "languageName": "Korean",
+      "nativeLanguageName": "한국어",
+      "languageCode": "ko",
+      "script": "Hang",
+      "direction": "ltr",
+      "phrase": "사랑해",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "koryak",
+      "languageName": "Koryak",
+      "languageCode": "kpy",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "гымнан гыччи ылӈу тыкулӈыги",
+      "romanization": "ɣəmnan ɣəčči əlŋu təkulŋəɣi",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kristang",
+      "languageName": "Kristang",
+      "languageCode": "mcm",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Em t' amo'b",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kumyk",
+      "languageName": "Kumyk",
+      "languageCode": "kum",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен сени сюемен",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "central-kurdish",
+      "languageName": "Central Kurdish",
+      "nativeLanguageName": "کوردیی ناوەندی",
+      "languageCode": "ckb",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "من حەزم لێتە",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "northern-kurdish",
+      "languageName": "Northern Kurdish",
+      "nativeLanguageName": "kurdî (kurmancî)",
+      "languageCode": "kmr",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ez ji te hez dikim",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "kyrgyz",
+      "languageName": "Kyrgyz",
+      "nativeLanguageName": "кыргызча",
+      "languageCode": "ky",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен сени сүйөм",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lao",
+      "languageName": "Lao",
+      "nativeLanguageName": "ລາວ",
+      "languageCode": "lo",
+      "script": "Laoo",
+      "direction": "ltr",
+      "phrase": "ຂ້ອຍຮັກເຈົ້າ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "latin",
+      "languageName": "Latin",
+      "languageCode": "la",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: singular."
+    },
+    {
+      "id": "latvian",
+      "languageName": "Latvian",
+      "nativeLanguageName": "latviešu",
+      "languageCode": "lv",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "es mīlu tevi",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lezgi",
+      "languageName": "Lezgi",
+      "languageCode": "lez",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "заз вун кӏанзава",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lingala",
+      "languageName": "Lingala",
+      "nativeLanguageName": "lingála",
+      "languageCode": "ln",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nalingí yɔ̌",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lithuanian",
+      "languageName": "Lithuanian",
+      "nativeLanguageName": "lietuvių",
+      "languageCode": "lt",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "aš tave myliu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lombard",
+      "languageName": "Lombard",
+      "nativeLanguageName": "Lombard",
+      "languageCode": "lmo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "tə vöri bén",
+      "translationStatus": "needs-review",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary marks this translation as needing verification."
+    },
+    {
+      "id": "louisiana-creole",
+      "languageName": "Louisiana Creole",
+      "languageCode": "lou",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mo laime toi",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "low-german",
+      "languageName": "Low German",
+      "nativeLanguageName": "Neddersass’sch",
+      "languageCode": "nds",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ik leev di",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "luo",
+      "languageName": "Luo",
+      "nativeLanguageName": "Dholuo",
+      "languageCode": "luo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "aheri",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "lushootseed",
+      "languageName": "Lushootseed",
+      "languageCode": "lut",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ʔəsx̌aƛ̕tubicid čəd",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "luxembourgish",
+      "languageName": "Luxembourgish",
+      "nativeLanguageName": "Lëtzebuergesch",
+      "languageCode": "lb",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Ech hunn dech gär",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "macedonian",
+      "languageName": "Macedonian",
+      "nativeLanguageName": "македонски",
+      "languageCode": "mk",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "те сакам",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "malay",
+      "languageName": "Malay",
+      "nativeLanguageName": "Melayu",
+      "languageCode": "ms",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "saya cintakan awak",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "malayalam",
+      "languageName": "Malayalam",
+      "nativeLanguageName": "മലയാളം",
+      "languageCode": "ml",
+      "script": "Mlym",
+      "direction": "ltr",
+      "phrase": "ഞാൻ നിന്നെ പ്രേമിക്കുന്നു",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "maltese",
+      "languageName": "Maltese",
+      "nativeLanguageName": "Malti",
+      "languageCode": "mt",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nħobbok",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "manx",
+      "languageName": "Manx",
+      "nativeLanguageName": "Gaelg",
+      "languageCode": "gv",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ta graih aym ort",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "maori",
+      "languageName": "Māori",
+      "nativeLanguageName": "Māori",
+      "languageCode": "mi",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kei te aroha au i a koe",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "marathi",
+      "languageName": "Marathi",
+      "nativeLanguageName": "मराठी",
+      "languageCode": "mr",
+      "script": "Deva",
+      "direction": "ltr",
+      "phrase": "माझं तुझ्यावर प्रेम आहे",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "eastern-mari",
+      "languageName": "Eastern Mari",
+      "languageCode": "mhr",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мый тыйым йӧратем",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "mohawk",
+      "languageName": "Mohawk",
+      "languageCode": "moh",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "konoronhkwa",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "moksha",
+      "languageName": "Moksha",
+      "languageCode": "mdf",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "келькте",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "mongolian",
+      "languageName": "Mongolian",
+      "nativeLanguageName": "монгол",
+      "languageCode": "mn",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "би чамд хайртай",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "moore",
+      "languageName": "Moore",
+      "languageCode": "mos",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mam nonga fo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "navajo",
+      "languageName": "Navajo",
+      "languageCode": "nv",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ayóóʼánííníshʼní",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "neapolitan",
+      "languageName": "Neapolitan",
+      "languageCode": "nap",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ti amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "nepali",
+      "languageName": "Nepali",
+      "nativeLanguageName": "नेपाली",
+      "languageCode": "ne",
+      "script": "Deva",
+      "direction": "ltr",
+      "phrase": "म तिमीलाई माया गर्छु",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: I love you."
+    },
+    {
+      "id": "norwegian-bokmal",
+      "languageName": "Norwegian (Bokmål)",
+      "nativeLanguageName": "norsk bokmål",
+      "languageCode": "nb",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "jeg elsker deg",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: Bokmål, Riksmål, romantic."
+    },
+    {
+      "id": "occitan",
+      "languageName": "Occitan",
+      "nativeLanguageName": "occitan",
+      "languageCode": "oc",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "t'aimi",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "odia",
+      "languageName": "Odia",
+      "nativeLanguageName": "ଓଡ଼ିଆ",
+      "languageCode": "or",
+      "script": "Orya",
+      "direction": "ltr",
+      "phrase": "ମୁଁ ତୁମକୁ ଭଲପାଏ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ojibwe",
+      "languageName": "Ojibwe",
+      "languageCode": "oj",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "gizaagi'in",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "old-english",
+      "languageName": "Old English",
+      "languageCode": "ang",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "iċ lufiġe þē",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "old-tupi",
+      "languageName": "Old Tupi",
+      "languageCode": "tpw",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "oroaûsub",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "oneida",
+      "languageName": "Oneida",
+      "languageCode": "one",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kunolúkhwaʼ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "pangasinan",
+      "languageName": "Pangasinan",
+      "languageCode": "pag",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "inaro taka",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "papiamentu",
+      "languageName": "Papiamentu",
+      "languageCode": "pap",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mi stima bo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "pashto",
+      "languageName": "Pashto",
+      "nativeLanguageName": "پښتو",
+      "languageCode": "ps",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "تا سره مينه کوم",
+      "romanization": "tā sara mina kawəm",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "persian",
+      "languageName": "Persian",
+      "nativeLanguageName": "فارسی",
+      "languageCode": "fa",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "دوسْتَت دارَم",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "phuthi",
+      "languageName": "Phuthi",
+      "languageCode": "bnt-x-phuthi",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Giyakutshadza",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "pipil",
+      "languageName": "Pipil",
+      "languageCode": "ppl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nimetztasujta",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "polish",
+      "languageName": "Polish",
+      "nativeLanguageName": "polski",
+      "languageCode": "pl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kocham cię",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "portuguese",
+      "languageName": "Portuguese",
+      "nativeLanguageName": "português",
+      "languageCode": "pt",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "amo-te",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "punjabi",
+      "languageName": "Punjabi",
+      "nativeLanguageName": "ਪੰਜਾਬੀ",
+      "languageCode": "pa",
+      "script": "Guru",
+      "direction": "ltr",
+      "phrase": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: male speaker."
+    },
+    {
+      "id": "quechua",
+      "languageName": "Quechua",
+      "nativeLanguageName": "Runasimi",
+      "languageCode": "qu",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "qanta munani",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: Bolivia."
+    },
+    {
+      "id": "romanian",
+      "languageName": "Romanian",
+      "nativeLanguageName": "română",
+      "languageCode": "ro",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te iubesc",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "romansh",
+      "languageName": "Romansh",
+      "nativeLanguageName": "rumantsch",
+      "languageCode": "rm",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "jau hai tai gument",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "russian",
+      "languageName": "Russian",
+      "nativeLanguageName": "русский",
+      "languageCode": "ru",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "я тебя люблю",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: intimate, informal."
+    },
+    {
+      "id": "inari-sami",
+      "languageName": "Inari Sami",
+      "nativeLanguageName": "anarâškielâ",
+      "languageCode": "smn",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mun rähistâm tuu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "northern-sami",
+      "languageName": "Northern Sami",
+      "nativeLanguageName": "davvisámegiella",
+      "languageCode": "se",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mun ráhkistan du",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "skolt-sami",
+      "languageName": "Skolt Sami",
+      "languageCode": "sms",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mon rääʹǩǩstam tuu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "sanskrit",
+      "languageName": "Sanskrit",
+      "nativeLanguageName": "संस्कृत भाषा",
+      "languageCode": "sa",
+      "script": "Deva",
+      "direction": "ltr",
+      "phrase": "त्वयि स्निह्यामि",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "scots",
+      "languageName": "Scots",
+      "languageCode": "sco",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "A luive ye",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "scottish-gaelic",
+      "languageName": "Scottish Gaelic",
+      "nativeLanguageName": "Gàidhlig",
+      "languageCode": "gd",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "tha gràdh agam dhut",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: intimate."
+    },
+    {
+      "id": "serbo-croatian",
+      "languageName": "Serbo-Croatian",
+      "nativeLanguageName": "srpski (latinica)",
+      "languageCode": "sh",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ja te volim",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "shona",
+      "languageName": "Shona",
+      "nativeLanguageName": "chiShona",
+      "languageCode": "sn",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Ndinokuda",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "shor",
+      "languageName": "Shor",
+      "languageCode": "cjs",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мен саға кӧленчам",
+      "romanization": "men sağa kölençam",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "sinhalese",
+      "languageName": "Sinhalese",
+      "nativeLanguageName": "සිංහල",
+      "languageCode": "si",
+      "script": "Sinh",
+      "direction": "ltr",
+      "phrase": "මම ඔයාට ආදරෙයි",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "slovak",
+      "languageName": "Slovak",
+      "nativeLanguageName": "slovenčina",
+      "languageCode": "sk",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ľúbim ťa",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "slovene",
+      "languageName": "Slovene",
+      "nativeLanguageName": "slovenščina",
+      "languageCode": "sl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ljubim te",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "somali",
+      "languageName": "Somali",
+      "nativeLanguageName": "Soomaali",
+      "languageCode": "so",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Waan ku jeclahay",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "sotho",
+      "languageName": "Sotho",
+      "nativeLanguageName": "Sesotho",
+      "languageCode": "st",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ke a go rata",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "spanish",
+      "languageName": "Spanish",
+      "nativeLanguageName": "español",
+      "languageCode": "es",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: usually romantic."
+    },
+    {
+      "id": "sundanese",
+      "languageName": "Sundanese",
+      "nativeLanguageName": "Basa Sunda",
+      "languageCode": "su",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Abdi bogoh ka anjeun",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "swahili",
+      "languageName": "Swahili",
+      "nativeLanguageName": "Kiswahili",
+      "languageCode": "sw",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nakupenda",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "swedish",
+      "languageName": "Swedish",
+      "nativeLanguageName": "svenska",
+      "languageCode": "sv",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "jag älskar dig",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "sylheti",
+      "languageName": "Sylheti",
+      "languageCode": "syl",
+      "script": "Sylo",
+      "direction": "ltr",
+      "phrase": "ꠝꠥꠁ ꠔꠥꠝꠣꠞꠦ ꠜꠣꠟꠣ ꠙꠣꠁ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tabasaran",
+      "languageName": "Tabasaran",
+      "languageCode": "tab",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "узуз уву ккунжазуз",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tagalog",
+      "languageName": "Tagalog",
+      "nativeLanguageName": "Filipino",
+      "languageCode": "tl",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mahal kita",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tahitian",
+      "languageName": "Tahitian",
+      "languageCode": "ty",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ua here vau ia oe",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tajik",
+      "languageName": "Tajik",
+      "nativeLanguageName": "тоҷикӣ",
+      "languageCode": "tg",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "ман туро дӯст медорам",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tamil",
+      "languageName": "Tamil",
+      "nativeLanguageName": "தமிழ்",
+      "languageCode": "ta",
+      "script": "Taml",
+      "direction": "ltr",
+      "phrase": "நான் உன்னைக் காதலிக்கிறேன்",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tatar",
+      "languageName": "Tatar",
+      "nativeLanguageName": "татар",
+      "languageCode": "tt",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мин сине яратам",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "telugu",
+      "languageName": "Telugu",
+      "nativeLanguageName": "తెలుగు",
+      "languageCode": "te",
+      "script": "Telu",
+      "direction": "ltr",
+      "phrase": "నేను నిన్ను ప్రేమిస్తున్నాను",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "thai",
+      "languageName": "Thai",
+      "nativeLanguageName": "ไทย",
+      "languageCode": "th",
+      "script": "Thai",
+      "direction": "ltr",
+      "phrase": "ผมรักคุณ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: informal, male speaker."
+    },
+    {
+      "id": "tok-pisin",
+      "languageName": "Tok Pisin",
+      "languageCode": "tpi",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mi lavim yu",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tswana",
+      "languageName": "Tswana",
+      "nativeLanguageName": "Setswana",
+      "languageCode": "tn",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ke a go rata",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "tumbuka",
+      "languageName": "Tumbuka",
+      "languageCode": "tum",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "nkhukutemwa",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "turkish",
+      "languageName": "Turkish",
+      "nativeLanguageName": "Türkçe",
+      "languageCode": "tr",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "seni seviyorum",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "turkmen",
+      "languageName": "Turkmen",
+      "nativeLanguageName": "türkmen dili",
+      "languageCode": "tk",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "men seni söýýärin",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "udmurt",
+      "languageName": "Udmurt",
+      "languageCode": "udm",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мон тонэ яратӥсько",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "ukrainian",
+      "languageName": "Ukrainian",
+      "nativeLanguageName": "українська",
+      "languageCode": "uk",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "я тебе кохаю",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: intimate."
+    },
+    {
+      "id": "urdu",
+      "languageName": "Urdu",
+      "nativeLanguageName": "اردو",
+      "languageCode": "ur",
+      "script": "Arab",
+      "direction": "rtl",
+      "phrase": "مُجھے تُم سے پْیار ہَے",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: no gender."
+    },
+    {
+      "id": "uzbek",
+      "languageName": "Uzbek",
+      "nativeLanguageName": "o‘zbek",
+      "languageCode": "uz",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "men seni sevaman",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "venetan",
+      "languageName": "Venetan",
+      "nativeLanguageName": "veneto",
+      "languageCode": "vec",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "te amo",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "vietnamese",
+      "languageName": "Vietnamese",
+      "nativeLanguageName": "Tiếng Việt",
+      "languageCode": "vi",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "anh yêu em",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: husband to wife, boyfriend to girlfriend."
+    },
+    {
+      "id": "volapuk",
+      "languageName": "Volapük",
+      "languageCode": "vo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "Löfob oli",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "welsh",
+      "languageName": "Welsh",
+      "nativeLanguageName": "Cymraeg",
+      "languageCode": "cy",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "'Rwy'n dy garu di",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "xhosa",
+      "languageName": "Xhosa",
+      "nativeLanguageName": "IsiXhosa",
+      "languageCode": "xh",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ndiyakuthanda",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "yakut",
+      "languageName": "Yakut",
+      "nativeLanguageName": "саха тыла",
+      "languageCode": "sah",
+      "script": "Cyrl",
+      "direction": "ltr",
+      "phrase": "мин эйигин таптыыбын",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "yiddish",
+      "languageName": "Yiddish",
+      "nativeLanguageName": "ייִדיש",
+      "languageCode": "yi",
+      "script": "Hebr",
+      "direction": "rtl",
+      "phrase": "איך ליבע דיך",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "yoruba",
+      "languageName": "Yoruba",
+      "nativeLanguageName": "Èdè Yorùbá",
+      "languageCode": "yo",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "mo nífẹ̀ẹ́ rẹ",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      },
+      "notes": "Wiktionary qualifier: casual."
+    },
+    {
+      "id": "yup-ik",
+      "languageName": "Yup'ik",
+      "languageCode": "esu",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "kenkamken",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "zazaki",
+      "languageName": "Zazaki",
+      "languageCode": "zza",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ez to sinena",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "id": "zulu",
+      "languageName": "Zulu",
+      "nativeLanguageName": "isiZulu",
+      "languageCode": "zu",
+      "script": "Latn",
+      "direction": "ltr",
+      "phrase": "ngiyakuthanda",
+      "translationStatus": "attested",
+      "source": {
+        "name": "English Wiktionary, “I love you” — translations (romantic sense)",
+        "url": "https://en.wiktionary.org/w/index.php?title=I_love_you&oldid=92711314",
+        "revision": 92711314,
+        "retrieved": "2026-10-10",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ]
+}
